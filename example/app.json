@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Vision Image Picker Example",
+    "slug": "vision-image-picker-example",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "visionimagepickerexample",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to test the in-app image picker library.",
+        "NSPhotoLibraryUsageDescription": "This app may access your photo library to test image picker functionality."
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    }
+  }
+}
